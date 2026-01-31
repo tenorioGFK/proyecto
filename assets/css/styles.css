@@ -1,0 +1,173 @@
+/* ===== RESET BÁSICO ===== */
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== FONDO GENERAL ===== */
+body.bg-main {
+  background: linear-gradient(180deg, #EA8443, #F5B672);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== TARJETAS ===== */
+.box {
+  background-color: #FFE7A1;
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  animation: fadeUp 0.4s ease;
+}
+
+/* ===== TÍTULOS ===== */
+h1, h3, h4, h5 {
+  color: #5A2E0E;
+  text-align: center;
+}
+
+h1 {
+  font-weight: bold;
+}
+
+/* ===== BOTONES ===== */
+.btn {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.btn-main {
+  background-color: #EF9D5B;
+  border: none;
+  color: #5A2E0E;
+}
+
+.btn-main:hover {
+  background-color: #EA8443;
+  color: #fff;
+}
+
+.btn-secondary {
+  background-color: #F5B672;
+  border: none;
+  color: #5A2E0E;
+}
+
+.btn-secondary:hover {
+  background-color: #EF9D5B;
+  color: #fff;
+}
+
+.btn-dark {
+  background-color: #EA8443;
+  border: none;
+}
+
+.btn-danger {
+  border-radius: 10px;
+}
+
+/* ===== LISTAS ===== */
+.list-group-item {
+  border-radius: 10px;
+  margin-bottom: 8px;
+  border: none;
+}
+
+/* ===== INGRESOS / EGRESOS ===== */
+.ingreso {
+  color: #1E7E34;
+  font-weight: 500;
+}
+
+.egreso {
+  color: #C82333;
+  font-weight: 500;
+}
+
+/* ===== INPUTS ===== */
+.form-control {
+  border-radius: 10px;
+}
+
+/* ===== MODAL NUEVO CONTACTO ===== */
+.modal-custom {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(90, 46, 14, 0.6); /* marrón oscuro del tema */
+  z-index: 1050;
+}
+
+/* CONTENIDO DEL MODAL */
+.modal-content-custom {
+  background-color: #FFE7A1; /* mismo color que .box */
+  padding: 25px;
+  width: 360px;
+  margin: 120px auto;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  animation: fadeUp 0.3s ease;
+}
+
+/* TÍTULO DEL MODAL */
+.modal-content-custom h5 {
+  color: #5A2E0E;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* INPUTS DEL MODAL */
+.modal-content-custom .form-control {
+  border-radius: 10px;
+}
+
+/* BOTONES DEL MODAL */
+.modal-content-custom #guardarContacto {
+  background-color: #EF9D5B;
+  color: #5A2E0E;
+  border: none;
+}
+
+.modal-content-custom #guardarContacto:hover {
+  background-color: #EA8443;
+  color: #fff;
+}
+
+.modal-content-custom #cerrarModal {
+  background-color: #F5B672;
+  color: #5A2E0E;
+  border: none;
+}
+
+.modal-content-custom #cerrarModal:hover {
+  background-color: #EF9D5B;
+  color: #fff;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 576px) {
+  .box {
+    margin: 30px 15px;
+  }
+
+  .modal-content-custom {
+    width: 90%;
+    margin: 80px auto;
+  }
+}
